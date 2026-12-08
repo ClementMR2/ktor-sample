@@ -1,4 +1,4 @@
-package fr.btsciel
+package fr.btsciel.modules
 
 import io.ktor.server.application.*
 import io.ktor.serialization.kotlinx.json.*

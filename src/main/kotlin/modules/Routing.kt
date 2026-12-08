@@ -1,4 +1,4 @@
-package fr.btsciel
+package fr.btsciel.modules
 
 import fr.btsciel.bdd_MySql.Gestion
 import io.ktor.server.application.*
