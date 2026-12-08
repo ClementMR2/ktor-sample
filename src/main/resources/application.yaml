@@ -1,0 +1,8 @@
+ktor:
+  deployment:
+    port: 8080
+  application:
+    modules:
+      - fr.btsciel.HttpKt.configureHttp
+      - fr.btsciel.SerializationKt.configureSerialization
+      - fr.btsciel.RoutingKt.configureRouting
