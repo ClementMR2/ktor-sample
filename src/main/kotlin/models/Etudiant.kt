@@ -1,5 +1,8 @@
 package fr.btsciel.models
 
+import kotlinx.serialization.Serializable
+
+@Serializable
 data class Etudiant(
     var id: Int? = null,
     var firstname: String? = null,

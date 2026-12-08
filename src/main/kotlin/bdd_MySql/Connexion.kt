@@ -9,15 +9,17 @@ class Connexion(url :String, username:String, password:String) {
 
     init {
         try {
-            Class.forName("com.mysql.jdbc.Driver")
-        } catch(e : ClassNotFoundException) {
-            println("Driver not found")
-        }
+            Class.forName("com.mysql.cj.jdbc.Driver")
 
-        try {
             conn = DriverManager.getConnection(url, username, password)
+
+            println("Connexion SQL réussie !")
+
+        } catch (e: ClassNotFoundException) {
+            println("Driver MySQL introuvable : ${e.message}")
+
         } catch (e: SQLException) {
-            println("Error in Connexion")
+            println("Erreur SQL : ${e.message}")
         }
     }
 
