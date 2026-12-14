@@ -10,16 +10,11 @@ fun Application.configureRouting() {
         get("/") {
             call.respondText("Hello world!")
         }
-        get("/etudiants") {
+        get("/getAll") {
             call.respond(Gestion().getAllEtudiants())
         }
-        get("/etudiant/{id}") {
-            val id = call.parameters["id"]?.toIntOrNull()
-
-            if (id == null) {
-                call.respondText("ID invalide")
-                return@get
-            }
+        get("/get/{id}") {
+            val id = call.parameters["id"]!!.toInt()
 
             call.respond(Gestion().getEtudiant(id) as Any)
         }
